@@ -11,6 +11,87 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		0A75E8828F304606BF877176 /* ZalandoSans-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 420700870EBA49859FA73737 /* ZalandoSans-Black.ttf */; };
+		ED8483EAED0A441FB6E4C0DE /* ZalandoSans-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6101883FC52046F081A2C893 /* ZalandoSans-BlackItalic.ttf */; };
+		6A44DB70B4534D50A925779D /* ZalandoSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BDFDA6C7C3FF4B28ABCF1BCE /* ZalandoSans-Bold.ttf */; };
+		5F528709BABD4942AFB3A559 /* ZalandoSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 80C65277F6654582B4268334 /* ZalandoSans-BoldItalic.ttf */; };
+		673457AC3CA7454EB426DB07 /* ZalandoSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA1786C1E8A14060BDBC759B /* ZalandoSans-ExtraBold.ttf */; };
+		F20E37350BFB46FB9E2950E8 /* ZalandoSans-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 03D95A67B67648AD8D7BF484 /* ZalandoSans-ExtraBoldItalic.ttf */; };
+		29C2FC27622540C48ADD245A /* ZalandoSans-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2109DA416EBD40E9B1565F99 /* ZalandoSans-ExtraLight.ttf */; };
+		690B01D70AAB4E52A0A6B324 /* ZalandoSans-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1FCD6AE76694BA69CFED61F /* ZalandoSans-ExtraLightItalic.ttf */; };
+		5884E6DB82E2483391094725 /* ZalandoSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 90DCEF4404F84D61AD328E02 /* ZalandoSans-Italic.ttf */; };
+		2A5225C613B4459BB8E766E1 /* ZalandoSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3219B9F566E347AD85F92574 /* ZalandoSans-Light.ttf */; };
+		CBB9AD2E5A3A4F75986E385D /* ZalandoSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E9A7D91C3BC44DAB92C9B5A9 /* ZalandoSans-LightItalic.ttf */; };
+		1C501345A6E04C868DB805D9 /* ZalandoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5433B35940EA4C869B106FC7 /* ZalandoSans-Medium.ttf */; };
+		E8358FEDF29B452C96C94A8E /* ZalandoSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 85A1EFAED3694562A35ABD24 /* ZalandoSans-MediumItalic.ttf */; };
+		2403DB1E88A747B0B7C6B4E3 /* ZalandoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A07C08072FEB4A1A85F4CCF9 /* ZalandoSans-Regular.ttf */; };
+		9F7DBEFC4DD54A239E0F269F /* ZalandoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ACD9855708C04A1581FB6919 /* ZalandoSans-SemiBold.ttf */; };
+		D25A9E5712604DAF970696A9 /* ZalandoSans-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 32A8932DA5D5419291384A28 /* ZalandoSans-SemiBoldItalic.ttf */; };
+		F8727439A11A488AA53F67A1 /* ZalandoSans_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 075C15977F8D48A7B628A96D /* ZalandoSans_Condensed-Black.ttf */; };
+		B6AAFC91DC1B4B1780FD8FF1 /* ZalandoSans_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B953202050EF4E00A82A2794 /* ZalandoSans_Condensed-BlackItalic.ttf */; };
+		EF05DA540DF047B6BED88337 /* ZalandoSans_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D9C5653A75B44E0CA9279803 /* ZalandoSans_Condensed-Bold.ttf */; };
+		035F3459DAE04A8F9B79A347 /* ZalandoSans_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3560017FF30D47D98DFEE6D4 /* ZalandoSans_Condensed-BoldItalic.ttf */; };
+		81EE4EA3CB9F4AFDBF46927B /* ZalandoSans_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 053082BD824948EEB791E789 /* ZalandoSans_Condensed-ExtraBold.ttf */; };
+		9EFC59D0A2AD4B9CB8EA4142 /* ZalandoSans_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 57CA918F4F574D868CC1D231 /* ZalandoSans_Condensed-ExtraBoldItalic.ttf */; };
+		439012EDA2734D1CBF030925 /* ZalandoSans_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 71444044FEF845A7843007AC /* ZalandoSans_Condensed-ExtraLight.ttf */; };
+		AAB328A2A3B74773943B3DF7 /* ZalandoSans_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 65A449C461D74C6E9A21E005 /* ZalandoSans_Condensed-ExtraLightItalic.ttf */; };
+		E04545887BE64731B7A47648 /* ZalandoSans_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D6B16B12F25C4C72BCDEF0DE /* ZalandoSans_Condensed-Italic.ttf */; };
+		FCFA4F267D5248A5AEA57D76 /* ZalandoSans_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6A4C5AC74BB84AC9B29A5F84 /* ZalandoSans_Condensed-Light.ttf */; };
+		05C03C1A95BD4F10AB60D6F2 /* ZalandoSans_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F162B324A7C64409808B80EF /* ZalandoSans_Condensed-LightItalic.ttf */; };
+		E30EAE1EC5164E4EBC93A874 /* ZalandoSans_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A1A869C48EBC4A2D872F5B49 /* ZalandoSans_Condensed-Medium.ttf */; };
+		83810ACCAE284F64899603B0 /* ZalandoSans_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8508980A1694DA0887C8E58 /* ZalandoSans_Condensed-MediumItalic.ttf */; };
+		EC2075B3DF8D417FB1EA1D23 /* ZalandoSans_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 44CBB7DCA8E541199F66FD01 /* ZalandoSans_Condensed-Regular.ttf */; };
+		37E87B1020E9442A995CDE28 /* ZalandoSans_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20FDD2E8E76470E9207236F /* ZalandoSans_Condensed-SemiBold.ttf */; };
+		34D5E1F0C15A48BC829DC790 /* ZalandoSans_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4E6724555B0541E18BE72D49 /* ZalandoSans_Condensed-SemiBoldItalic.ttf */; };
+		7CC8FEB06E764429A6442F78 /* ZalandoSans_Expanded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1DB253F65A3542F891625F9B /* ZalandoSans_Expanded-Black.ttf */; };
+		C1E007BD8539413FBD48AB07 /* ZalandoSans_Expanded-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 63AFF873F436424194F6D7CC /* ZalandoSans_Expanded-BlackItalic.ttf */; };
+		038A6ECB4B3843EB8C6CB42C /* ZalandoSans_Expanded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 49664C410F7F4771B14999D0 /* ZalandoSans_Expanded-Bold.ttf */; };
+		992B284D5BB84AA589E2138B /* ZalandoSans_Expanded-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 247F3B1ABCD345FA921CB823 /* ZalandoSans_Expanded-BoldItalic.ttf */; };
+		904367575F3543FF8761703F /* ZalandoSans_Expanded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2F1A4AB3ED5B4291A8ED04C3 /* ZalandoSans_Expanded-ExtraBold.ttf */; };
+		60E351476D744D81B07B357F /* ZalandoSans_Expanded-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2C18FE5132DE430E9BBB6C94 /* ZalandoSans_Expanded-ExtraBoldItalic.ttf */; };
+		D3041E3AA24E473C8076C042 /* ZalandoSans_Expanded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 77C1D9DFB3A8435DB60164FB /* ZalandoSans_Expanded-ExtraLight.ttf */; };
+		F18911D9D3D84D0B8C6275D7 /* ZalandoSans_Expanded-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 89CDE5696D344AF79FEEE386 /* ZalandoSans_Expanded-ExtraLightItalic.ttf */; };
+		CCA0756FE81A48CFACCFD263 /* ZalandoSans_Expanded-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BCF6A1DEB9464D81A736CCAA /* ZalandoSans_Expanded-Italic.ttf */; };
+		1207A225229E4D81B89C395A /* ZalandoSans_Expanded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 24C03D98BDC5459499A84D39 /* ZalandoSans_Expanded-Light.ttf */; };
+		8DD62C3702AA4506AF95163C /* ZalandoSans_Expanded-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D5D730A894AC490CB2F51FAE /* ZalandoSans_Expanded-LightItalic.ttf */; };
+		8571DD6DE0C5448B88C6DB58 /* ZalandoSans_Expanded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 07F6CA45C9E0473B8E6914AB /* ZalandoSans_Expanded-Medium.ttf */; };
+		FD82A61CE28B4189BE37D6F3 /* ZalandoSans_Expanded-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A17D0EA2D52749E681B67A06 /* ZalandoSans_Expanded-MediumItalic.ttf */; };
+		4F2010616CDF4F8EBC2FFC02 /* ZalandoSans_Expanded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9D2491B98A674CEF8026A09E /* ZalandoSans_Expanded-Regular.ttf */; };
+		C597706903E34C61AF521A8A /* ZalandoSans_Expanded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 598E82A385904D91B1E41D62 /* ZalandoSans_Expanded-SemiBold.ttf */; };
+		84A7B1094A774525B4BF0394 /* ZalandoSans_Expanded-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ADEB0F56556B44ACBA10CC50 /* ZalandoSans_Expanded-SemiBoldItalic.ttf */; };
+		41DB7F3084D74C839CC5E2E9 /* ZalandoSans_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A5B462330F1B4A8F80DAD8D0 /* ZalandoSans_SemiCondensed-Black.ttf */; };
+		754BB68DAED941A184A44481 /* ZalandoSans_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 916CFFA3C02C40A483651927 /* ZalandoSans_SemiCondensed-BlackItalic.ttf */; };
+		592440CCEACB4D198AA35F0C /* ZalandoSans_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EFF8344497EE4682A3F151D1 /* ZalandoSans_SemiCondensed-Bold.ttf */; };
+		9CD1B3DF902F4F298BC13CFB /* ZalandoSans_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EEF1865505654331A5FE925C /* ZalandoSans_SemiCondensed-BoldItalic.ttf */; };
+		3A4DF7732187413E8C10E2C9 /* ZalandoSans_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 608D3D802C194EAF908BDFCD /* ZalandoSans_SemiCondensed-ExtraBold.ttf */; };
+		DE8D3D2732BE4057A5391E11 /* ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9AD74D5B62C9415FA90B79C6 /* ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf */; };
+		23C5C637E0514CF888FAACF1 /* ZalandoSans_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FBB2AC6A6F594AC8980046B7 /* ZalandoSans_SemiCondensed-ExtraLight.ttf */; };
+		3327D5B752BB4C96840EF292 /* ZalandoSans_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 683F54EF6B6A43D2BA729EEE /* ZalandoSans_SemiCondensed-ExtraLightItalic.ttf */; };
+		F1FB0579FCAD496C848A5670 /* ZalandoSans_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 261ED9ACBAC441D681773279 /* ZalandoSans_SemiCondensed-Italic.ttf */; };
+		D3627BC4F4F5410E8C2EFC6A /* ZalandoSans_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B9B21CBA9C0B477FB9625E15 /* ZalandoSans_SemiCondensed-Light.ttf */; };
+		108953A461C54462ADE202E7 /* ZalandoSans_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 31582D02060B46D2B13DFD0F /* ZalandoSans_SemiCondensed-LightItalic.ttf */; };
+		D37206E66EAD40568D01A3FC /* ZalandoSans_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DD6F22438E5F47A5AE8D225D /* ZalandoSans_SemiCondensed-Medium.ttf */; };
+		29D39A147D894B1D9FE23D44 /* ZalandoSans_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8FD9B5BB8F4E402F8913C013 /* ZalandoSans_SemiCondensed-MediumItalic.ttf */; };
+		DD0F30A066EB452DA5BBBC05 /* ZalandoSans_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CE5303E1566942A1BE38E14E /* ZalandoSans_SemiCondensed-Regular.ttf */; };
+		1A5D7E8DA26D4DD6925890DF /* ZalandoSans_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 019DD1F7AC734190B5938A19 /* ZalandoSans_SemiCondensed-SemiBold.ttf */; };
+		829AFA7EA78946E388EAEFA9 /* ZalandoSans_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0A3165FE4C5D4239AC48C32B /* ZalandoSans_SemiCondensed-SemiBoldItalic.ttf */; };
+		E249D9CEDBA84FB9863C9454 /* ZalandoSans_SemiExpanded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 43A11512484943AB99AFCDB4 /* ZalandoSans_SemiExpanded-Black.ttf */; };
+		E586C796BB834B0EA4D2B1A5 /* ZalandoSans_SemiExpanded-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CB76A2781B664BF4A070174B /* ZalandoSans_SemiExpanded-BlackItalic.ttf */; };
+		B8F70780B4C7475E96F9D271 /* ZalandoSans_SemiExpanded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 50F28AFF80FA41D7A63B65A2 /* ZalandoSans_SemiExpanded-Bold.ttf */; };
+		D56971D91FBE42EC94C9332C /* ZalandoSans_SemiExpanded-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 816003E444EB4128B0066885 /* ZalandoSans_SemiExpanded-BoldItalic.ttf */; };
+		5CCCA6E8ECCB4D3495A0A6E6 /* ZalandoSans_SemiExpanded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 95DD8ED370FE4044990176E5 /* ZalandoSans_SemiExpanded-ExtraBold.ttf */; };
+		CCDD27BABF9E471FA4ABF0C0 /* ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A472B1E31D854F92ADE3EE5B /* ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf */; };
+		5CFDE0D9C580494DBD10EBB2 /* ZalandoSans_SemiExpanded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 537150B1718A4582AAC465AB /* ZalandoSans_SemiExpanded-ExtraLight.ttf */; };
+		10D0030F518C45D5B8415FDA /* ZalandoSans_SemiExpanded-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8935C7525EE149D6BEF51EB4 /* ZalandoSans_SemiExpanded-ExtraLightItalic.ttf */; };
+		8E2C11E634744425861C8BE6 /* ZalandoSans_SemiExpanded-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C523734AB6F74383856F7AFE /* ZalandoSans_SemiExpanded-Italic.ttf */; };
+		C5B862C8947F4D989C6C73DC /* ZalandoSans_SemiExpanded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 150FCA21F791461083E8E4D5 /* ZalandoSans_SemiExpanded-Light.ttf */; };
+		FC03089EB0734C37877DF1E7 /* ZalandoSans_SemiExpanded-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F7D6669503CC4E5D986F6BA8 /* ZalandoSans_SemiExpanded-LightItalic.ttf */; };
+		79A5A33FF12441DFB316B74D /* ZalandoSans_SemiExpanded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1E5B471CDA94FA593495C16 /* ZalandoSans_SemiExpanded-Medium.ttf */; };
+		9863B2F75D514A28B07417C7 /* ZalandoSans_SemiExpanded-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EBEEC57126441EEA3301132 /* ZalandoSans_SemiExpanded-MediumItalic.ttf */; };
+		5C2812A231F14E3DB8CDA2ED /* ZalandoSans_SemiExpanded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B433345155CE40908B6D9992 /* ZalandoSans_SemiExpanded-Regular.ttf */; };
+		FDAD6B9D51CB4E859971B518 /* ZalandoSans_SemiExpanded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 510B8DB5D0D8470FB693EF67 /* ZalandoSans_SemiExpanded-SemiBold.ttf */; };
+		DB5C99A507934E579ABDF723 /* ZalandoSans_SemiExpanded-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B04418E715DA45C0BABF63C9 /* ZalandoSans_SemiExpanded-SemiBoldItalic.ttf */; };
+		8EE80D8077D34079AEF6B902 /* helper.js in Resources */ = {isa = PBXBuildFile; fileRef = 3DCAB5462B0C40E4811D45C9 /* helper.js */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +105,87 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = HostelOutpass/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = HostelOutpass/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		420700870EBA49859FA73737 /* ZalandoSans-Black.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-Black.ttf"; path = "../assets/fonts/ZalandoSans-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6101883FC52046F081A2C893 /* ZalandoSans-BlackItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-BlackItalic.ttf"; path = "../assets/fonts/ZalandoSans-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BDFDA6C7C3FF4B28ABCF1BCE /* ZalandoSans-Bold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-Bold.ttf"; path = "../assets/fonts/ZalandoSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		80C65277F6654582B4268334 /* ZalandoSans-BoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-BoldItalic.ttf"; path = "../assets/fonts/ZalandoSans-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FA1786C1E8A14060BDBC759B /* ZalandoSans-ExtraBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-ExtraBold.ttf"; path = "../assets/fonts/ZalandoSans-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		03D95A67B67648AD8D7BF484 /* ZalandoSans-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-ExtraBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2109DA416EBD40E9B1565F99 /* ZalandoSans-ExtraLight.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-ExtraLight.ttf"; path = "../assets/fonts/ZalandoSans-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D1FCD6AE76694BA69CFED61F /* ZalandoSans-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-ExtraLightItalic.ttf"; path = "../assets/fonts/ZalandoSans-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		90DCEF4404F84D61AD328E02 /* ZalandoSans-Italic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-Italic.ttf"; path = "../assets/fonts/ZalandoSans-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3219B9F566E347AD85F92574 /* ZalandoSans-Light.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-Light.ttf"; path = "../assets/fonts/ZalandoSans-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E9A7D91C3BC44DAB92C9B5A9 /* ZalandoSans-LightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-LightItalic.ttf"; path = "../assets/fonts/ZalandoSans-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5433B35940EA4C869B106FC7 /* ZalandoSans-Medium.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-Medium.ttf"; path = "../assets/fonts/ZalandoSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		85A1EFAED3694562A35ABD24 /* ZalandoSans-MediumItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-MediumItalic.ttf"; path = "../assets/fonts/ZalandoSans-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A07C08072FEB4A1A85F4CCF9 /* ZalandoSans-Regular.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-Regular.ttf"; path = "../assets/fonts/ZalandoSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ACD9855708C04A1581FB6919 /* ZalandoSans-SemiBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-SemiBold.ttf"; path = "../assets/fonts/ZalandoSans-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		32A8932DA5D5419291384A28 /* ZalandoSans-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans-SemiBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		075C15977F8D48A7B628A96D /* ZalandoSans_Condensed-Black.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-Black.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B953202050EF4E00A82A2794 /* ZalandoSans_Condensed-BlackItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-BlackItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D9C5653A75B44E0CA9279803 /* ZalandoSans_Condensed-Bold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-Bold.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3560017FF30D47D98DFEE6D4 /* ZalandoSans_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-BoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		053082BD824948EEB791E789 /* ZalandoSans_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-ExtraBold.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		57CA918F4F574D868CC1D231 /* ZalandoSans_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-ExtraBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		71444044FEF845A7843007AC /* ZalandoSans_Condensed-ExtraLight.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-ExtraLight.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		65A449C461D74C6E9A21E005 /* ZalandoSans_Condensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-ExtraLightItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D6B16B12F25C4C72BCDEF0DE /* ZalandoSans_Condensed-Italic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-Italic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6A4C5AC74BB84AC9B29A5F84 /* ZalandoSans_Condensed-Light.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-Light.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F162B324A7C64409808B80EF /* ZalandoSans_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-LightItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A1A869C48EBC4A2D872F5B49 /* ZalandoSans_Condensed-Medium.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-Medium.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B8508980A1694DA0887C8E58 /* ZalandoSans_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-MediumItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		44CBB7DCA8E541199F66FD01 /* ZalandoSans_Condensed-Regular.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-Regular.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A20FDD2E8E76470E9207236F /* ZalandoSans_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-SemiBold.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4E6724555B0541E18BE72D49 /* ZalandoSans_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Condensed-SemiBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1DB253F65A3542F891625F9B /* ZalandoSans_Expanded-Black.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-Black.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		63AFF873F436424194F6D7CC /* ZalandoSans_Expanded-BlackItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-BlackItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		49664C410F7F4771B14999D0 /* ZalandoSans_Expanded-Bold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-Bold.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		247F3B1ABCD345FA921CB823 /* ZalandoSans_Expanded-BoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-BoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2F1A4AB3ED5B4291A8ED04C3 /* ZalandoSans_Expanded-ExtraBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-ExtraBold.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2C18FE5132DE430E9BBB6C94 /* ZalandoSans_Expanded-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-ExtraBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		77C1D9DFB3A8435DB60164FB /* ZalandoSans_Expanded-ExtraLight.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-ExtraLight.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		89CDE5696D344AF79FEEE386 /* ZalandoSans_Expanded-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-ExtraLightItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BCF6A1DEB9464D81A736CCAA /* ZalandoSans_Expanded-Italic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-Italic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		24C03D98BDC5459499A84D39 /* ZalandoSans_Expanded-Light.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-Light.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D5D730A894AC490CB2F51FAE /* ZalandoSans_Expanded-LightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-LightItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		07F6CA45C9E0473B8E6914AB /* ZalandoSans_Expanded-Medium.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-Medium.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A17D0EA2D52749E681B67A06 /* ZalandoSans_Expanded-MediumItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-MediumItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9D2491B98A674CEF8026A09E /* ZalandoSans_Expanded-Regular.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-Regular.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		598E82A385904D91B1E41D62 /* ZalandoSans_Expanded-SemiBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-SemiBold.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ADEB0F56556B44ACBA10CC50 /* ZalandoSans_Expanded-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_Expanded-SemiBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_Expanded-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A5B462330F1B4A8F80DAD8D0 /* ZalandoSans_SemiCondensed-Black.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-Black.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		916CFFA3C02C40A483651927 /* ZalandoSans_SemiCondensed-BlackItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-BlackItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EFF8344497EE4682A3F151D1 /* ZalandoSans_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-Bold.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EEF1865505654331A5FE925C /* ZalandoSans_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-BoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		608D3D802C194EAF908BDFCD /* ZalandoSans_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-ExtraBold.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9AD74D5B62C9415FA90B79C6 /* ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FBB2AC6A6F594AC8980046B7 /* ZalandoSans_SemiCondensed-ExtraLight.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-ExtraLight.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		683F54EF6B6A43D2BA729EEE /* ZalandoSans_SemiCondensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-ExtraLightItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		261ED9ACBAC441D681773279 /* ZalandoSans_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-Italic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B9B21CBA9C0B477FB9625E15 /* ZalandoSans_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-Light.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		31582D02060B46D2B13DFD0F /* ZalandoSans_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-LightItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		DD6F22438E5F47A5AE8D225D /* ZalandoSans_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-Medium.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8FD9B5BB8F4E402F8913C013 /* ZalandoSans_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-MediumItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CE5303E1566942A1BE38E14E /* ZalandoSans_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-Regular.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		019DD1F7AC734190B5938A19 /* ZalandoSans_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-SemiBold.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0A3165FE4C5D4239AC48C32B /* ZalandoSans_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiCondensed-SemiBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		43A11512484943AB99AFCDB4 /* ZalandoSans_SemiExpanded-Black.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-Black.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CB76A2781B664BF4A070174B /* ZalandoSans_SemiExpanded-BlackItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-BlackItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		50F28AFF80FA41D7A63B65A2 /* ZalandoSans_SemiExpanded-Bold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-Bold.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		816003E444EB4128B0066885 /* ZalandoSans_SemiExpanded-BoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-BoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		95DD8ED370FE4044990176E5 /* ZalandoSans_SemiExpanded-ExtraBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-ExtraBold.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A472B1E31D854F92ADE3EE5B /* ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		537150B1718A4582AAC465AB /* ZalandoSans_SemiExpanded-ExtraLight.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-ExtraLight.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8935C7525EE149D6BEF51EB4 /* ZalandoSans_SemiExpanded-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-ExtraLightItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C523734AB6F74383856F7AFE /* ZalandoSans_SemiExpanded-Italic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-Italic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		150FCA21F791461083E8E4D5 /* ZalandoSans_SemiExpanded-Light.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-Light.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F7D6669503CC4E5D986F6BA8 /* ZalandoSans_SemiExpanded-LightItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-LightItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C1E5B471CDA94FA593495C16 /* ZalandoSans_SemiExpanded-Medium.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-Medium.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8EBEEC57126441EEA3301132 /* ZalandoSans_SemiExpanded-MediumItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-MediumItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B433345155CE40908B6D9992 /* ZalandoSans_SemiExpanded-Regular.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-Regular.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		510B8DB5D0D8470FB693EF67 /* ZalandoSans_SemiExpanded-SemiBold.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-SemiBold.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B04418E715DA45C0BABF63C9 /* ZalandoSans_SemiExpanded-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "ZalandoSans_SemiExpanded-SemiBoldItalic.ttf"; path = "../assets/fonts/ZalandoSans_SemiExpanded-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3DCAB5462B0C40E4811D45C9 /* helper.js */ = {isa = PBXFileReference; name = "helper.js"; path = "../assets/fonts/helper.js"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +236,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				2BA8005262BF4005A4D51574 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +259,95 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		2BA8005262BF4005A4D51574 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				420700870EBA49859FA73737 /* ZalandoSans-Black.ttf */,
+				6101883FC52046F081A2C893 /* ZalandoSans-BlackItalic.ttf */,
+				BDFDA6C7C3FF4B28ABCF1BCE /* ZalandoSans-Bold.ttf */,
+				80C65277F6654582B4268334 /* ZalandoSans-BoldItalic.ttf */,
+				FA1786C1E8A14060BDBC759B /* ZalandoSans-ExtraBold.ttf */,
+				03D95A67B67648AD8D7BF484 /* ZalandoSans-ExtraBoldItalic.ttf */,
+				2109DA416EBD40E9B1565F99 /* ZalandoSans-ExtraLight.ttf */,
+				D1FCD6AE76694BA69CFED61F /* ZalandoSans-ExtraLightItalic.ttf */,
+				90DCEF4404F84D61AD328E02 /* ZalandoSans-Italic.ttf */,
+				3219B9F566E347AD85F92574 /* ZalandoSans-Light.ttf */,
+				E9A7D91C3BC44DAB92C9B5A9 /* ZalandoSans-LightItalic.ttf */,
+				5433B35940EA4C869B106FC7 /* ZalandoSans-Medium.ttf */,
+				85A1EFAED3694562A35ABD24 /* ZalandoSans-MediumItalic.ttf */,
+				A07C08072FEB4A1A85F4CCF9 /* ZalandoSans-Regular.ttf */,
+				ACD9855708C04A1581FB6919 /* ZalandoSans-SemiBold.ttf */,
+				32A8932DA5D5419291384A28 /* ZalandoSans-SemiBoldItalic.ttf */,
+				075C15977F8D48A7B628A96D /* ZalandoSans_Condensed-Black.ttf */,
+				B953202050EF4E00A82A2794 /* ZalandoSans_Condensed-BlackItalic.ttf */,
+				D9C5653A75B44E0CA9279803 /* ZalandoSans_Condensed-Bold.ttf */,
+				3560017FF30D47D98DFEE6D4 /* ZalandoSans_Condensed-BoldItalic.ttf */,
+				053082BD824948EEB791E789 /* ZalandoSans_Condensed-ExtraBold.ttf */,
+				57CA918F4F574D868CC1D231 /* ZalandoSans_Condensed-ExtraBoldItalic.ttf */,
+				71444044FEF845A7843007AC /* ZalandoSans_Condensed-ExtraLight.ttf */,
+				65A449C461D74C6E9A21E005 /* ZalandoSans_Condensed-ExtraLightItalic.ttf */,
+				D6B16B12F25C4C72BCDEF0DE /* ZalandoSans_Condensed-Italic.ttf */,
+				6A4C5AC74BB84AC9B29A5F84 /* ZalandoSans_Condensed-Light.ttf */,
+				F162B324A7C64409808B80EF /* ZalandoSans_Condensed-LightItalic.ttf */,
+				A1A869C48EBC4A2D872F5B49 /* ZalandoSans_Condensed-Medium.ttf */,
+				B8508980A1694DA0887C8E58 /* ZalandoSans_Condensed-MediumItalic.ttf */,
+				44CBB7DCA8E541199F66FD01 /* ZalandoSans_Condensed-Regular.ttf */,
+				A20FDD2E8E76470E9207236F /* ZalandoSans_Condensed-SemiBold.ttf */,
+				4E6724555B0541E18BE72D49 /* ZalandoSans_Condensed-SemiBoldItalic.ttf */,
+				1DB253F65A3542F891625F9B /* ZalandoSans_Expanded-Black.ttf */,
+				63AFF873F436424194F6D7CC /* ZalandoSans_Expanded-BlackItalic.ttf */,
+				49664C410F7F4771B14999D0 /* ZalandoSans_Expanded-Bold.ttf */,
+				247F3B1ABCD345FA921CB823 /* ZalandoSans_Expanded-BoldItalic.ttf */,
+				2F1A4AB3ED5B4291A8ED04C3 /* ZalandoSans_Expanded-ExtraBold.ttf */,
+				2C18FE5132DE430E9BBB6C94 /* ZalandoSans_Expanded-ExtraBoldItalic.ttf */,
+				77C1D9DFB3A8435DB60164FB /* ZalandoSans_Expanded-ExtraLight.ttf */,
+				89CDE5696D344AF79FEEE386 /* ZalandoSans_Expanded-ExtraLightItalic.ttf */,
+				BCF6A1DEB9464D81A736CCAA /* ZalandoSans_Expanded-Italic.ttf */,
+				24C03D98BDC5459499A84D39 /* ZalandoSans_Expanded-Light.ttf */,
+				D5D730A894AC490CB2F51FAE /* ZalandoSans_Expanded-LightItalic.ttf */,
+				07F6CA45C9E0473B8E6914AB /* ZalandoSans_Expanded-Medium.ttf */,
+				A17D0EA2D52749E681B67A06 /* ZalandoSans_Expanded-MediumItalic.ttf */,
+				9D2491B98A674CEF8026A09E /* ZalandoSans_Expanded-Regular.ttf */,
+				598E82A385904D91B1E41D62 /* ZalandoSans_Expanded-SemiBold.ttf */,
+				ADEB0F56556B44ACBA10CC50 /* ZalandoSans_Expanded-SemiBoldItalic.ttf */,
+				A5B462330F1B4A8F80DAD8D0 /* ZalandoSans_SemiCondensed-Black.ttf */,
+				916CFFA3C02C40A483651927 /* ZalandoSans_SemiCondensed-BlackItalic.ttf */,
+				EFF8344497EE4682A3F151D1 /* ZalandoSans_SemiCondensed-Bold.ttf */,
+				EEF1865505654331A5FE925C /* ZalandoSans_SemiCondensed-BoldItalic.ttf */,
+				608D3D802C194EAF908BDFCD /* ZalandoSans_SemiCondensed-ExtraBold.ttf */,
+				9AD74D5B62C9415FA90B79C6 /* ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf */,
+				FBB2AC6A6F594AC8980046B7 /* ZalandoSans_SemiCondensed-ExtraLight.ttf */,
+				683F54EF6B6A43D2BA729EEE /* ZalandoSans_SemiCondensed-ExtraLightItalic.ttf */,
+				261ED9ACBAC441D681773279 /* ZalandoSans_SemiCondensed-Italic.ttf */,
+				B9B21CBA9C0B477FB9625E15 /* ZalandoSans_SemiCondensed-Light.ttf */,
+				31582D02060B46D2B13DFD0F /* ZalandoSans_SemiCondensed-LightItalic.ttf */,
+				DD6F22438E5F47A5AE8D225D /* ZalandoSans_SemiCondensed-Medium.ttf */,
+				8FD9B5BB8F4E402F8913C013 /* ZalandoSans_SemiCondensed-MediumItalic.ttf */,
+				CE5303E1566942A1BE38E14E /* ZalandoSans_SemiCondensed-Regular.ttf */,
+				019DD1F7AC734190B5938A19 /* ZalandoSans_SemiCondensed-SemiBold.ttf */,
+				0A3165FE4C5D4239AC48C32B /* ZalandoSans_SemiCondensed-SemiBoldItalic.ttf */,
+				43A11512484943AB99AFCDB4 /* ZalandoSans_SemiExpanded-Black.ttf */,
+				CB76A2781B664BF4A070174B /* ZalandoSans_SemiExpanded-BlackItalic.ttf */,
+				50F28AFF80FA41D7A63B65A2 /* ZalandoSans_SemiExpanded-Bold.ttf */,
+				816003E444EB4128B0066885 /* ZalandoSans_SemiExpanded-BoldItalic.ttf */,
+				95DD8ED370FE4044990176E5 /* ZalandoSans_SemiExpanded-ExtraBold.ttf */,
+				A472B1E31D854F92ADE3EE5B /* ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf */,
+				537150B1718A4582AAC465AB /* ZalandoSans_SemiExpanded-ExtraLight.ttf */,
+				8935C7525EE149D6BEF51EB4 /* ZalandoSans_SemiExpanded-ExtraLightItalic.ttf */,
+				C523734AB6F74383856F7AFE /* ZalandoSans_SemiExpanded-Italic.ttf */,
+				150FCA21F791461083E8E4D5 /* ZalandoSans_SemiExpanded-Light.ttf */,
+				F7D6669503CC4E5D986F6BA8 /* ZalandoSans_SemiExpanded-LightItalic.ttf */,
+				C1E5B471CDA94FA593495C16 /* ZalandoSans_SemiExpanded-Medium.ttf */,
+				8EBEEC57126441EEA3301132 /* ZalandoSans_SemiExpanded-MediumItalic.ttf */,
+				B433345155CE40908B6D9992 /* ZalandoSans_SemiExpanded-Regular.ttf */,
+				510B8DB5D0D8470FB693EF67 /* ZalandoSans_SemiExpanded-SemiBold.ttf */,
+				B04418E715DA45C0BABF63C9 /* ZalandoSans_SemiExpanded-SemiBoldItalic.ttf */,
+				3DCAB5462B0C40E4811D45C9 /* helper.js */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +411,87 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				0A75E8828F304606BF877176 /* ZalandoSans-Black.ttf in Resources */,
+				ED8483EAED0A441FB6E4C0DE /* ZalandoSans-BlackItalic.ttf in Resources */,
+				6A44DB70B4534D50A925779D /* ZalandoSans-Bold.ttf in Resources */,
+				5F528709BABD4942AFB3A559 /* ZalandoSans-BoldItalic.ttf in Resources */,
+				673457AC3CA7454EB426DB07 /* ZalandoSans-ExtraBold.ttf in Resources */,
+				F20E37350BFB46FB9E2950E8 /* ZalandoSans-ExtraBoldItalic.ttf in Resources */,
+				29C2FC27622540C48ADD245A /* ZalandoSans-ExtraLight.ttf in Resources */,
+				690B01D70AAB4E52A0A6B324 /* ZalandoSans-ExtraLightItalic.ttf in Resources */,
+				5884E6DB82E2483391094725 /* ZalandoSans-Italic.ttf in Resources */,
+				2A5225C613B4459BB8E766E1 /* ZalandoSans-Light.ttf in Resources */,
+				CBB9AD2E5A3A4F75986E385D /* ZalandoSans-LightItalic.ttf in Resources */,
+				1C501345A6E04C868DB805D9 /* ZalandoSans-Medium.ttf in Resources */,
+				E8358FEDF29B452C96C94A8E /* ZalandoSans-MediumItalic.ttf in Resources */,
+				2403DB1E88A747B0B7C6B4E3 /* ZalandoSans-Regular.ttf in Resources */,
+				9F7DBEFC4DD54A239E0F269F /* ZalandoSans-SemiBold.ttf in Resources */,
+				D25A9E5712604DAF970696A9 /* ZalandoSans-SemiBoldItalic.ttf in Resources */,
+				F8727439A11A488AA53F67A1 /* ZalandoSans_Condensed-Black.ttf in Resources */,
+				B6AAFC91DC1B4B1780FD8FF1 /* ZalandoSans_Condensed-BlackItalic.ttf in Resources */,
+				EF05DA540DF047B6BED88337 /* ZalandoSans_Condensed-Bold.ttf in Resources */,
+				035F3459DAE04A8F9B79A347 /* ZalandoSans_Condensed-BoldItalic.ttf in Resources */,
+				81EE4EA3CB9F4AFDBF46927B /* ZalandoSans_Condensed-ExtraBold.ttf in Resources */,
+				9EFC59D0A2AD4B9CB8EA4142 /* ZalandoSans_Condensed-ExtraBoldItalic.ttf in Resources */,
+				439012EDA2734D1CBF030925 /* ZalandoSans_Condensed-ExtraLight.ttf in Resources */,
+				AAB328A2A3B74773943B3DF7 /* ZalandoSans_Condensed-ExtraLightItalic.ttf in Resources */,
+				E04545887BE64731B7A47648 /* ZalandoSans_Condensed-Italic.ttf in Resources */,
+				FCFA4F267D5248A5AEA57D76 /* ZalandoSans_Condensed-Light.ttf in Resources */,
+				05C03C1A95BD4F10AB60D6F2 /* ZalandoSans_Condensed-LightItalic.ttf in Resources */,
+				E30EAE1EC5164E4EBC93A874 /* ZalandoSans_Condensed-Medium.ttf in Resources */,
+				83810ACCAE284F64899603B0 /* ZalandoSans_Condensed-MediumItalic.ttf in Resources */,
+				EC2075B3DF8D417FB1EA1D23 /* ZalandoSans_Condensed-Regular.ttf in Resources */,
+				37E87B1020E9442A995CDE28 /* ZalandoSans_Condensed-SemiBold.ttf in Resources */,
+				34D5E1F0C15A48BC829DC790 /* ZalandoSans_Condensed-SemiBoldItalic.ttf in Resources */,
+				7CC8FEB06E764429A6442F78 /* ZalandoSans_Expanded-Black.ttf in Resources */,
+				C1E007BD8539413FBD48AB07 /* ZalandoSans_Expanded-BlackItalic.ttf in Resources */,
+				038A6ECB4B3843EB8C6CB42C /* ZalandoSans_Expanded-Bold.ttf in Resources */,
+				992B284D5BB84AA589E2138B /* ZalandoSans_Expanded-BoldItalic.ttf in Resources */,
+				904367575F3543FF8761703F /* ZalandoSans_Expanded-ExtraBold.ttf in Resources */,
+				60E351476D744D81B07B357F /* ZalandoSans_Expanded-ExtraBoldItalic.ttf in Resources */,
+				D3041E3AA24E473C8076C042 /* ZalandoSans_Expanded-ExtraLight.ttf in Resources */,
+				F18911D9D3D84D0B8C6275D7 /* ZalandoSans_Expanded-ExtraLightItalic.ttf in Resources */,
+				CCA0756FE81A48CFACCFD263 /* ZalandoSans_Expanded-Italic.ttf in Resources */,
+				1207A225229E4D81B89C395A /* ZalandoSans_Expanded-Light.ttf in Resources */,
+				8DD62C3702AA4506AF95163C /* ZalandoSans_Expanded-LightItalic.ttf in Resources */,
+				8571DD6DE0C5448B88C6DB58 /* ZalandoSans_Expanded-Medium.ttf in Resources */,
+				FD82A61CE28B4189BE37D6F3 /* ZalandoSans_Expanded-MediumItalic.ttf in Resources */,
+				4F2010616CDF4F8EBC2FFC02 /* ZalandoSans_Expanded-Regular.ttf in Resources */,
+				C597706903E34C61AF521A8A /* ZalandoSans_Expanded-SemiBold.ttf in Resources */,
+				84A7B1094A774525B4BF0394 /* ZalandoSans_Expanded-SemiBoldItalic.ttf in Resources */,
+				41DB7F3084D74C839CC5E2E9 /* ZalandoSans_SemiCondensed-Black.ttf in Resources */,
+				754BB68DAED941A184A44481 /* ZalandoSans_SemiCondensed-BlackItalic.ttf in Resources */,
+				592440CCEACB4D198AA35F0C /* ZalandoSans_SemiCondensed-Bold.ttf in Resources */,
+				9CD1B3DF902F4F298BC13CFB /* ZalandoSans_SemiCondensed-BoldItalic.ttf in Resources */,
+				3A4DF7732187413E8C10E2C9 /* ZalandoSans_SemiCondensed-ExtraBold.ttf in Resources */,
+				DE8D3D2732BE4057A5391E11 /* ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				23C5C637E0514CF888FAACF1 /* ZalandoSans_SemiCondensed-ExtraLight.ttf in Resources */,
+				3327D5B752BB4C96840EF292 /* ZalandoSans_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+				F1FB0579FCAD496C848A5670 /* ZalandoSans_SemiCondensed-Italic.ttf in Resources */,
+				D3627BC4F4F5410E8C2EFC6A /* ZalandoSans_SemiCondensed-Light.ttf in Resources */,
+				108953A461C54462ADE202E7 /* ZalandoSans_SemiCondensed-LightItalic.ttf in Resources */,
+				D37206E66EAD40568D01A3FC /* ZalandoSans_SemiCondensed-Medium.ttf in Resources */,
+				29D39A147D894B1D9FE23D44 /* ZalandoSans_SemiCondensed-MediumItalic.ttf in Resources */,
+				DD0F30A066EB452DA5BBBC05 /* ZalandoSans_SemiCondensed-Regular.ttf in Resources */,
+				1A5D7E8DA26D4DD6925890DF /* ZalandoSans_SemiCondensed-SemiBold.ttf in Resources */,
+				829AFA7EA78946E388EAEFA9 /* ZalandoSans_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				E249D9CEDBA84FB9863C9454 /* ZalandoSans_SemiExpanded-Black.ttf in Resources */,
+				E586C796BB834B0EA4D2B1A5 /* ZalandoSans_SemiExpanded-BlackItalic.ttf in Resources */,
+				B8F70780B4C7475E96F9D271 /* ZalandoSans_SemiExpanded-Bold.ttf in Resources */,
+				D56971D91FBE42EC94C9332C /* ZalandoSans_SemiExpanded-BoldItalic.ttf in Resources */,
+				5CCCA6E8ECCB4D3495A0A6E6 /* ZalandoSans_SemiExpanded-ExtraBold.ttf in Resources */,
+				CCDD27BABF9E471FA4ABF0C0 /* ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf in Resources */,
+				5CFDE0D9C580494DBD10EBB2 /* ZalandoSans_SemiExpanded-ExtraLight.ttf in Resources */,
+				10D0030F518C45D5B8415FDA /* ZalandoSans_SemiExpanded-ExtraLightItalic.ttf in Resources */,
+				8E2C11E634744425861C8BE6 /* ZalandoSans_SemiExpanded-Italic.ttf in Resources */,
+				C5B862C8947F4D989C6C73DC /* ZalandoSans_SemiExpanded-Light.ttf in Resources */,
+				FC03089EB0734C37877DF1E7 /* ZalandoSans_SemiExpanded-LightItalic.ttf in Resources */,
+				79A5A33FF12441DFB316B74D /* ZalandoSans_SemiExpanded-Medium.ttf in Resources */,
+				9863B2F75D514A28B07417C7 /* ZalandoSans_SemiExpanded-MediumItalic.ttf in Resources */,
+				5C2812A231F14E3DB8CDA2ED /* ZalandoSans_SemiExpanded-Regular.ttf in Resources */,
+				FDAD6B9D51CB4E859971B518 /* ZalandoSans_SemiExpanded-SemiBold.ttf in Resources */,
+				DB5C99A507934E579ABDF723 /* ZalandoSans_SemiExpanded-SemiBoldItalic.ttf in Resources */,
+				8EE80D8077D34079AEF6B902 /* helper.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

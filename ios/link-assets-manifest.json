@@ -1,0 +1,329 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/helper.js",
+      "sha1": "d716c2fddb34d55b91862ef1a7b0f1d3cf958663"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-Black.ttf",
+      "sha1": "a9e4e7d878c524facf3d44a7b37075ae3ed01f7e"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-BlackItalic.ttf",
+      "sha1": "960eab36349336c0e7e65655b64dac502ee5832c"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-Bold.ttf",
+      "sha1": "525857f0fc51856abf1f30daf9c4a426848c7be9"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-BoldItalic.ttf",
+      "sha1": "a296beab8406d1102661fc2a4fabe616b201480b"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-ExtraBold.ttf",
+      "sha1": "374e094426d41fd7322e3568f495ae8562e69723"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-ExtraBoldItalic.ttf",
+      "sha1": "c5d519ce50c93af456e6b2e4380ca2d5f2e46862"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-ExtraLight.ttf",
+      "sha1": "cf48fd28df6d9e6e970cbaa311ec7a0669490dcf"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-ExtraLightItalic.ttf",
+      "sha1": "b440ebf905773be1616bd0e7709046d077ae586e"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-Italic.ttf",
+      "sha1": "0421e1aa68add24e70b1855b4af3380ac346e8f8"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-Light.ttf",
+      "sha1": "91652b6ccd0d986863592ce889f2791986de58d5"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-LightItalic.ttf",
+      "sha1": "92881155053a512f7cb78ec20ed6977144bd581b"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-Medium.ttf",
+      "sha1": "b63837894c74a8c8fff906b0d73449834638b394"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-MediumItalic.ttf",
+      "sha1": "94d2356f02119150504ed908127b1a2adb8cdf32"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-Regular.ttf",
+      "sha1": "22ad9994cde287c72ebad09eeddfb4f78a843fa3"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-SemiBold.ttf",
+      "sha1": "2b8e07097efa675ce9a3c88f8202e3a65c1176a8"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans-SemiBoldItalic.ttf",
+      "sha1": "440e5637cf15bf09f789898c8b9d1173933a3130"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-Black.ttf",
+      "sha1": "9e2be88951d23a1718ced2f25e3ef4b5716337ea"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-BlackItalic.ttf",
+      "sha1": "363c181b23e0a9d02d7577a7750f77fe00bfe26c"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-Bold.ttf",
+      "sha1": "4ced4b5bf2a7d0c3850251991ae4f1e69d2a8297"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-BoldItalic.ttf",
+      "sha1": "0076c645341ff21bdb4bc2b7fc84fca0a3ad8ae7"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-ExtraBold.ttf",
+      "sha1": "d3203ac9c5208f6fc6e11c9209595860fb3a61d2"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-ExtraBoldItalic.ttf",
+      "sha1": "dd70f078270742d573fb0d52a094f30114597895"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-ExtraLight.ttf",
+      "sha1": "eda9f4dc8466e60e1cacccc128e7742a6811b521"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-ExtraLightItalic.ttf",
+      "sha1": "0ddcba2dd1578c9b0b648e929c7c06caae642215"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-Italic.ttf",
+      "sha1": "dc7912d89279fd84ef05e91246cfae1b1c07ca6b"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-Light.ttf",
+      "sha1": "6f23f1e1a5127b7719e27e37d265523532782fe1"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-LightItalic.ttf",
+      "sha1": "5e15f0078d76501e8a56f5f0a7df1d91cf73633f"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-Medium.ttf",
+      "sha1": "72b76b00f1bbbb965f3ce8c4fa2ba8c22042e429"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-MediumItalic.ttf",
+      "sha1": "60936162d464ba08e23499e1fba825cb5a789f10"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-Regular.ttf",
+      "sha1": "21f345fe0e42d16998dbf179f13369c1e4983f0c"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-SemiBold.ttf",
+      "sha1": "3e0fc83f8cc6bb7ce9d14dad18bb29d25db1dacf"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Condensed-SemiBoldItalic.ttf",
+      "sha1": "46168485acf7514809514a7395b87f42592f22f8"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-Black.ttf",
+      "sha1": "641abdc1439b2f6eaeabe0e844b13897316ccb6a"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-BlackItalic.ttf",
+      "sha1": "c7d6a23081d7b9fe510337a9ae33774a870c9e52"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-Bold.ttf",
+      "sha1": "d8acc2b4afbcc0c9fc39893b6920bf34ac5d94c6"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-BoldItalic.ttf",
+      "sha1": "22757ca09d2f8e9de1f47f652800038dbd4919e6"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-ExtraBold.ttf",
+      "sha1": "d4d32f53ddcb29ba22fde9f88a5825fad96d0e6a"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-ExtraBoldItalic.ttf",
+      "sha1": "a6c7f54fefd5f35deb536efe869f491fb861a388"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-ExtraLight.ttf",
+      "sha1": "5e967f0acac5f0817f46657c7b1123d674f9c318"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-ExtraLightItalic.ttf",
+      "sha1": "4bcfc8ea15f43ec956fccd40479faecaade8ae87"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-Italic.ttf",
+      "sha1": "ae01d4178caf91af5b2892aae4e75dafad1fc065"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-Light.ttf",
+      "sha1": "048f0b057ecb4a2a7506be6ed2feea05d9bab016"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-LightItalic.ttf",
+      "sha1": "620862a18981296e4963769857ec870541454931"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-Medium.ttf",
+      "sha1": "33550e7482856f15fa803fb85f6431387846004f"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-MediumItalic.ttf",
+      "sha1": "9a52353258bf8f5276a204bd375c377b7a09912a"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-Regular.ttf",
+      "sha1": "9a24b7ac311bc7e87908ae2de436047756625e4b"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-SemiBold.ttf",
+      "sha1": "1009ac53d80292ad6d0615fef712e986d45ec084"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_Expanded-SemiBoldItalic.ttf",
+      "sha1": "2e7daf360ae2e8e2d296e0fa6bb46e527b1af5af"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-Black.ttf",
+      "sha1": "62076f1952d6a0cab5acb1fce84b7f711361155f"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-BlackItalic.ttf",
+      "sha1": "0374f085e57a3b8ebb9203a35ab52f1a88945fba"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-Bold.ttf",
+      "sha1": "a0d5ae3688c9bba6b6666c013e47b57564c6752a"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-BoldItalic.ttf",
+      "sha1": "49b007ae6f69b22f4b556a4fcccfe4e9766f58b4"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-ExtraBold.ttf",
+      "sha1": "88093338fc4dcf431eefc196e0d143bec8af004c"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf",
+      "sha1": "d46ac52505d5301ac6c6a4f11447e489cae33c3c"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-ExtraLight.ttf",
+      "sha1": "8d9ff407831267451a3ee46c5e1908ad9838eb46"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-ExtraLightItalic.ttf",
+      "sha1": "2ba05184bcef40df4692d90b70c6288bbe207c9c"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-Italic.ttf",
+      "sha1": "9d3015b7b27520e11d4fbc01f491b96b0a139283"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-Light.ttf",
+      "sha1": "b05a7a563ec928fd9d2d77fa5d5041bf949f8501"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-LightItalic.ttf",
+      "sha1": "cbbadfcd07d042bb5380c2f039d36cd3e19a68a1"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-Medium.ttf",
+      "sha1": "6f81adcfdc915b9b217bb614a2a227e75a759ddd"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-MediumItalic.ttf",
+      "sha1": "8a1f11c96939d6317eef1d0a0c3e0245e203b6c4"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-Regular.ttf",
+      "sha1": "d2fea24e39a0636893a8197ac2c5d1766e3e7d9f"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-SemiBold.ttf",
+      "sha1": "ba074dd6f77cd5cd61ce1387c31b738988f90d51"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiCondensed-SemiBoldItalic.ttf",
+      "sha1": "93796598650f1bc69d593dd30f27b9a3892842b2"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-Black.ttf",
+      "sha1": "bd7ce6fe07395952ff790009cb789b45ac7363d8"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-BlackItalic.ttf",
+      "sha1": "1cdedb32ca4931f136d1bf22ec78153437f6a8a6"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-Bold.ttf",
+      "sha1": "7133eb346a41682281a157659ed0f6050e6ca1ef"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-BoldItalic.ttf",
+      "sha1": "966e4c709f7ddb0772797db35041fcdb2ca68571"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-ExtraBold.ttf",
+      "sha1": "77314c37a4817df0ffe5f1fdf5a9685f6a0abd9a"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf",
+      "sha1": "4f937739c444f5493ca90331d8ac316638de9a14"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-ExtraLight.ttf",
+      "sha1": "b5718a6b85c20d6f7a8554e624203dafec4a46cb"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-ExtraLightItalic.ttf",
+      "sha1": "1495a8846e969e6b95003d988d57a31a3637dd72"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-Italic.ttf",
+      "sha1": "932746ebbf7183103a307f12c23425973279fda1"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-Light.ttf",
+      "sha1": "c2c87cb017f979ab1b355758d7e0150f7f83d610"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-LightItalic.ttf",
+      "sha1": "309d2d45ab3e364440f638886b1a712249b891cb"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-Medium.ttf",
+      "sha1": "76385b3c7f523e3e11377e4ed437a26ed89912ad"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-MediumItalic.ttf",
+      "sha1": "7169067e84ceecb31305180dd07fc4ef61c3fdd1"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-Regular.ttf",
+      "sha1": "71803ddb2a52d15915e88dd63e7ddf7efced4d37"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-SemiBold.ttf",
+      "sha1": "7b060dd802eac705790be30957c4c9f4a434ef71"
+    },
+    {
+      "path": "assets/fonts/ZalandoSans_SemiExpanded-SemiBoldItalic.ttf",
+      "sha1": "8db4df4b2db7db96411052707ee0d02d074e0219"
+    }
+  ]
+}

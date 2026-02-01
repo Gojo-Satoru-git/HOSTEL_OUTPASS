@@ -26,14 +26,13 @@
 	<true/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
-	  <!-- Do not change NSAllowsArbitraryLoads to true, or you will risk app rejection! -->
 		<key>NSAllowsArbitraryLoads</key>
 		<false/>
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string/>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>
@@ -48,5 +47,88 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>ZalandoSans-Black.ttf</string>
+		<string>ZalandoSans-BlackItalic.ttf</string>
+		<string>ZalandoSans-Bold.ttf</string>
+		<string>ZalandoSans-BoldItalic.ttf</string>
+		<string>ZalandoSans-ExtraBold.ttf</string>
+		<string>ZalandoSans-ExtraBoldItalic.ttf</string>
+		<string>ZalandoSans-ExtraLight.ttf</string>
+		<string>ZalandoSans-ExtraLightItalic.ttf</string>
+		<string>ZalandoSans-Italic.ttf</string>
+		<string>ZalandoSans-Light.ttf</string>
+		<string>ZalandoSans-LightItalic.ttf</string>
+		<string>ZalandoSans-Medium.ttf</string>
+		<string>ZalandoSans-MediumItalic.ttf</string>
+		<string>ZalandoSans-Regular.ttf</string>
+		<string>ZalandoSans-SemiBold.ttf</string>
+		<string>ZalandoSans-SemiBoldItalic.ttf</string>
+		<string>ZalandoSans_Condensed-Black.ttf</string>
+		<string>ZalandoSans_Condensed-BlackItalic.ttf</string>
+		<string>ZalandoSans_Condensed-Bold.ttf</string>
+		<string>ZalandoSans_Condensed-BoldItalic.ttf</string>
+		<string>ZalandoSans_Condensed-ExtraBold.ttf</string>
+		<string>ZalandoSans_Condensed-ExtraBoldItalic.ttf</string>
+		<string>ZalandoSans_Condensed-ExtraLight.ttf</string>
+		<string>ZalandoSans_Condensed-ExtraLightItalic.ttf</string>
+		<string>ZalandoSans_Condensed-Italic.ttf</string>
+		<string>ZalandoSans_Condensed-Light.ttf</string>
+		<string>ZalandoSans_Condensed-LightItalic.ttf</string>
+		<string>ZalandoSans_Condensed-Medium.ttf</string>
+		<string>ZalandoSans_Condensed-MediumItalic.ttf</string>
+		<string>ZalandoSans_Condensed-Regular.ttf</string>
+		<string>ZalandoSans_Condensed-SemiBold.ttf</string>
+		<string>ZalandoSans_Condensed-SemiBoldItalic.ttf</string>
+		<string>ZalandoSans_Expanded-Black.ttf</string>
+		<string>ZalandoSans_Expanded-BlackItalic.ttf</string>
+		<string>ZalandoSans_Expanded-Bold.ttf</string>
+		<string>ZalandoSans_Expanded-BoldItalic.ttf</string>
+		<string>ZalandoSans_Expanded-ExtraBold.ttf</string>
+		<string>ZalandoSans_Expanded-ExtraBoldItalic.ttf</string>
+		<string>ZalandoSans_Expanded-ExtraLight.ttf</string>
+		<string>ZalandoSans_Expanded-ExtraLightItalic.ttf</string>
+		<string>ZalandoSans_Expanded-Italic.ttf</string>
+		<string>ZalandoSans_Expanded-Light.ttf</string>
+		<string>ZalandoSans_Expanded-LightItalic.ttf</string>
+		<string>ZalandoSans_Expanded-Medium.ttf</string>
+		<string>ZalandoSans_Expanded-MediumItalic.ttf</string>
+		<string>ZalandoSans_Expanded-Regular.ttf</string>
+		<string>ZalandoSans_Expanded-SemiBold.ttf</string>
+		<string>ZalandoSans_Expanded-SemiBoldItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-Black.ttf</string>
+		<string>ZalandoSans_SemiCondensed-BlackItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-Bold.ttf</string>
+		<string>ZalandoSans_SemiCondensed-BoldItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-ExtraBold.ttf</string>
+		<string>ZalandoSans_SemiCondensed-ExtraBoldItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-ExtraLight.ttf</string>
+		<string>ZalandoSans_SemiCondensed-ExtraLightItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-Italic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-Light.ttf</string>
+		<string>ZalandoSans_SemiCondensed-LightItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-Medium.ttf</string>
+		<string>ZalandoSans_SemiCondensed-MediumItalic.ttf</string>
+		<string>ZalandoSans_SemiCondensed-Regular.ttf</string>
+		<string>ZalandoSans_SemiCondensed-SemiBold.ttf</string>
+		<string>ZalandoSans_SemiCondensed-SemiBoldItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-Black.ttf</string>
+		<string>ZalandoSans_SemiExpanded-BlackItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-Bold.ttf</string>
+		<string>ZalandoSans_SemiExpanded-BoldItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-ExtraBold.ttf</string>
+		<string>ZalandoSans_SemiExpanded-ExtraBoldItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-ExtraLight.ttf</string>
+		<string>ZalandoSans_SemiExpanded-ExtraLightItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-Italic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-Light.ttf</string>
+		<string>ZalandoSans_SemiExpanded-LightItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-Medium.ttf</string>
+		<string>ZalandoSans_SemiExpanded-MediumItalic.ttf</string>
+		<string>ZalandoSans_SemiExpanded-Regular.ttf</string>
+		<string>ZalandoSans_SemiExpanded-SemiBold.ttf</string>
+		<string>ZalandoSans_SemiExpanded-SemiBoldItalic.ttf</string>
+	</array>
 </dict>
 </plist>
